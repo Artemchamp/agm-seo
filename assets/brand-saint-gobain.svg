@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="88" viewBox="0 0 220 88" role="img" aria-labelledby="title desc">
+  <title id="title">Saint-Gobain</title>
+  <desc id="desc">Text logo placeholder for Saint-Gobain brand</desc>
+  <rect width="220" height="88" rx="10" fill="#ffffff"/>
+  <path d="M25 56h24M27 50h20M29 44h16M31 38h12M33 32h8" stroke="#202020" stroke-width="2"/>
+  <text x="132" y="54" fill="#202020" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700">SAINT-GOBAIN</text>
+</svg>
